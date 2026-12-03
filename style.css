@@ -466,6 +466,84 @@
     font-weight: 600;
 }
 
+/* con7 */
+.con7 {
+    background-color: #f4f2ff;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+.in7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 40px;
+    box-sizing: border-box;
+}
+
+.in7 h2 {
+    width: 700px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: #2b2b2b;
+    line-height: 1.4;
+}
+
+.a7 {
+    width: 500px;
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #8a8aa0;
+    line-height: 1.6;
+}
+
+.r7 {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.k7 {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.k7 p {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #2b2b2b;
+    line-height: 1.8;
+}
+
+.b7 {
+    width: 500px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #6a6a80;
+    line-height: 1.7;
+}
+
+.d7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 225px;
+    height: 46px;
+    margin-top: 25px;
+    background-color: #f1584d;
+    color: white;
+    border-radius:  10px 40px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
 
 
 
@@ -774,6 +852,57 @@
     .i6 {
         display: none;
     }
+    /* con7 */
+     .in7 {
+        padding: 30px 15px;
+    }
 
+    .in7 h2 {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .a7 {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .r7 {
+        flex-direction: column;
+        margin-top: 30px;
+    }
+
+    .k7 {
+        text-align: center;
+        flex: none;
+    }
+    .n7_1 img{
+        width:60px ;
+        height: 60px;
+
+    }
+     .n7_2 img{
+        width:66px ;
+        height: 66px;
+
+    }
+    .n7_3 img{
+        width:80px ;
+        height: 80px;
+
+    }
+     .n7_4 img{
+        width:80px ;
+        height: 80px;
+
+    }
+
+    .b7 {
+        width: 100%;
+    }
+
+    .d7 {
+        width: 100%;
+    }
     
 }
