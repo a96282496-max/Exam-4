@@ -379,6 +379,93 @@
     display: none;
 }
 
+/* con6 */
+.con6 {
+    background-color: #7a62ff;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+.in6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 40px 0 40px;
+    box-sizing: border-box;
+}
+
+.t6 {
+    width: 580px;
+    padding-bottom: 140px;
+}
+
+.t6 h2 {
+    font-size: 38px;
+    font-weight: 600;
+    color: white;
+    line-height: 1.3;
+}
+
+.t6 span {
+    color: #ffc93c;
+}
+
+.a6 {
+    margin-top: 25px;
+    font-size: 18px;
+    color: white;
+}
+
+.f6 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px 20px;
+    margin-top: 40px;
+}
+
+.n6 {
+    width: calc(50% - 10px);
+}
+
+.n6 p {
+    margin-bottom: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+}
+
+.n6 input {
+    width: 100%;
+    height: 46px;
+    padding-left: 35px;
+    box-sizing: border-box;
+    border: none;
+    background-color: white;
+    border-radius: 5px 40px;
+    font-size: 13px;
+}
+
+.c6 {
+    width: calc(50% - 10px);
+    font-size: 10px;
+    color: #d8d0ff;
+    line-height: 1.5;
+}
+
+.b6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(50% - 10px);
+    height: 46px;
+    background-color: #2fbe7c;
+    color: white;
+    border-radius: 5px 40px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
 
 
 
@@ -645,5 +732,48 @@
 
         margin-top: 30px;
     }
+    /* con6 */
+     .in6 {
+        padding: 30px 15px;
+    }
+
+    .t6 {
+        width: 100%;
+        padding-bottom: 0;
+    }
+
+    .t6 h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .a6 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .n6 {
+        width: 100%;
+    }
+
+    .n6 input {
+        height: 55px;
+    }
+
+    .c6 {
+        width: 100%;
+        order: 3;
+    }
+
+    .b6 {
+        width: 100%;
+        height: 55px;
+        order: 2;
+    }
+
+    .i6 {
+        display: none;
+    }
+
     
 }
